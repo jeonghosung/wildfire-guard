@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-03T01:37:30.766179+09:00",
+  "timestamp": "2026-12-04T05:55:31.336165+09:00",
   "location": "경기도 화성시",
   "nx": 57,
   "ny": 74,
-  "base_date": "20261203",
-  "base_time": "0100",
+  "base_date": "20261204",
+  "base_time": "0500",
   "raw": {
     "PTY": "0",
-    "REH": "97",
+    "REH": "98",
     "RN1": "0",
-    "T1H": "9.2",
-    "UUU": "-0.2",
-    "VEC": "90",
-    "VVV": "0",
-    "WSD": "0.3"
+    "T1H": "1.4",
+    "UUU": "0.2",
+    "VEC": "351",
+    "VVV": "-1.1",
+    "WSD": "1.2"
   },
   "parsed": {
-    "temperature": 9.2,
-    "humidity": 97,
-    "wind_speed": 0.3,
-    "wind_direction_deg": 90.0,
-    "wind_direction": "동풍",
+    "temperature": 1.4,
+    "humidity": 98,
+    "wind_speed": 1.2,
+    "wind_direction_deg": 351.0,
+    "wind_direction": "북풍",
     "precipitation": 0.0,
     "precipitation_type": "없음"
   },
@@ -28,6 +28,6 @@
     "level": "low",
     "label": "낮음",
     "desc": "정상 순찰 유지",
-    "score": 0.088
+    "score": 0.036
   }
 }
