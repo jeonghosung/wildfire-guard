@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T14:24:17.953414+09:00",
+  "timestamp": "2026-12-10T18:18:09.354184+09:00",
   "recommended_guards": 3,
   "elbow_point": 3,
   "best_efficiency_k": 3,
@@ -34,8 +34,8 @@
     "high_24": 3,
     "high_25": 3,
     "high_26": 3,
-    "high_27": 3,
-    "high_28": 3,
+    "high_27": 4,
+    "high_28": 4,
     "high_29": 3,
     "high_30": 4,
     "high_31": 5,
@@ -44,10 +44,10 @@
     "high_34": 4,
     "high_35": 4,
     "high_36": 4,
-    "high_37": 4,
+    "high_37": 5,
     "high_38": 5,
-    "high_39": 5,
-    "high_40": 5,
+    "high_39": 3,
+    "high_40": 4,
     "high_41": 4,
     "high_42": 3,
     "high_43": 3,
@@ -55,9 +55,9 @@
     "high_45": 3,
     "high_46": 3,
     "high_47": 3,
-    "high_48": 3,
-    "high_49": 3,
-    "high_50": 3
+    "high_48": 4,
+    "high_49": 4,
+    "high_50": 4
   },
   "analysis": [
     {
@@ -73,7 +73,7 @@
       "num_guards": 2,
       "total_distance_km": 100.72,
       "max_patrol_hours": 5.52,
-      "coverage_balance": 0.7293,
+      "coverage_balance": 0.73,
       "inertia": 1199.0338,
       "inertia_normalized": 0.5327,
       "efficiency_score": 1.5777
@@ -82,7 +82,7 @@
       "num_guards": 3,
       "total_distance_km": 75.01,
       "max_patrol_hours": 4.16,
-      "coverage_balance": 0.4214,
+      "coverage_balance": 0.422,
       "inertia": 733.2347,
       "inertia_normalized": 0.3258,
       "efficiency_score": 1.7773
@@ -91,7 +91,7 @@
       "num_guards": 4,
       "total_distance_km": 64.34,
       "max_patrol_hours": 3.84,
-      "coverage_balance": 0.5758,
+      "coverage_balance": 0.5761,
       "inertia": 552.4025,
       "inertia_normalized": 0.2454,
       "efficiency_score": 1.5737
@@ -100,7 +100,7 @@
       "num_guards": 5,
       "total_distance_km": 54.5,
       "max_patrol_hours": 3.84,
-      "coverage_balance": 0.5188,
+      "coverage_balance": 0.5179,
       "inertia": 446.2926,
       "inertia_normalized": 0.1983,
       "efficiency_score": 1.3916
@@ -109,7 +109,7 @@
       "num_guards": 6,
       "total_distance_km": 40.54,
       "max_patrol_hours": 1.74,
-      "coverage_balance": 0.7139,
+      "coverage_balance": 0.7129,
       "inertia": 171.7091,
       "inertia_normalized": 0.0763,
       "efficiency_score": 1.4511
@@ -118,43 +118,43 @@
       "num_guards": 7,
       "total_distance_km": 34.32,
       "max_patrol_hours": 1.63,
-      "coverage_balance": 0.8051,
+      "coverage_balance": 0.8053,
       "inertia": 132.1813,
       "inertia_normalized": 0.0587,
       "efficiency_score": 1.3047
     },
     {
       "num_guards": 8,
-      "total_distance_km": 24.68,
-      "max_patrol_hours": 1.3,
-      "coverage_balance": 0.7259,
-      "inertia": 85.971,
-      "inertia_normalized": 0.0382,
-      "efficiency_score": 1.2176
+      "total_distance_km": 21.12,
+      "max_patrol_hours": 1.19,
+      "coverage_balance": 0.7742,
+      "inertia": 59.5801,
+      "inertia_normalized": 0.0265,
+      "efficiency_score": 1.243
     },
     {
       "num_guards": 9,
-      "total_distance_km": 15.4,
-      "max_patrol_hours": 1.3,
-      "coverage_balance": 0.5766,
-      "inertia": 58.4172,
-      "inertia_normalized": 0.026,
-      "efficiency_score": 1.1312
+      "total_distance_km": 13.73,
+      "max_patrol_hours": 1.19,
+      "coverage_balance": 0.6691,
+      "inertia": 36.2797,
+      "inertia_normalized": 0.0161,
+      "efficiency_score": 1.1459
     },
     {
       "num_guards": 10,
-      "total_distance_km": 5.84,
-      "max_patrol_hours": 1.19,
-      "coverage_balance": 0.5537,
-      "inertia": 16.3552,
-      "inertia_normalized": 0.0073,
-      "efficiency_score": 1.0683
+      "total_distance_km": 7.89,
+      "max_patrol_hours": 1.0,
+      "coverage_balance": 0.6137,
+      "inertia": 19.9244,
+      "inertia_normalized": 0.0089,
+      "efficiency_score": 1.0672
     },
     {
       "num_guards": 11,
       "total_distance_km": 0.0,
       "max_patrol_hours": 1.0,
-      "coverage_balance": 0.5215,
+      "coverage_balance": 0.522,
       "inertia": 0.0,
       "inertia_normalized": 0.0,
       "efficiency_score": 1.003
@@ -163,7 +163,7 @@
       "num_guards": 12,
       "total_distance_km": 0.0,
       "max_patrol_hours": 1.0,
-      "coverage_balance": 0.5215,
+      "coverage_balance": 0.522,
       "inertia": 0.0,
       "inertia_normalized": 0.0,
       "efficiency_score": 0.9234
