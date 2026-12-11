@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T09:18:08.372146",
+  "timestamp": "2026-12-11T10:49:52.265900",
   "model": "RF+XGB 앙상블 Optuna튜닝 (시간대별 독립)",
   "model_version": "v5",
   "optuna_trials": 30,
@@ -108,9 +108,9 @@
     }
   },
   "weather_condition": {
-    "temperature": 7.3,
-    "humidity": 93,
-    "wind_speed": 0.2,
+    "temperature": 7.4,
+    "humidity": 80,
+    "wind_speed": 1.7,
     "month": 12
   },
   "forest_danger_grade": 2,
