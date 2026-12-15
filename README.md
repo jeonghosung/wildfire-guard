@@ -1,3 +1,5 @@
+> ⚠️ **Notice**: 본 프로젝트의 배포 사이트는 외부 API 키 만료 및 유지보수 종료로 인해 현재 데모 서비스가 중단되었습니다. 전체 소스 코드와 프로젝트 관련 설명, 시연 영상(또는 캡처)은 본 레포지토리에서 확인하실 수 있습니다.
+
 # 화성시 산불 감시요원 최적 노선도
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
