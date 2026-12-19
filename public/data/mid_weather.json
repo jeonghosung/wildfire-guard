@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-19T09:11:21.402582+09:00",
+  "timestamp": "2026-12-20T08:46:56.641776+09:00",
   "location": "경기도 화성시 (경기남부 예보구역)",
   "region_id": "11H10701",
-  "base_date": "20261219",
-  "tmfc": "202612190600",
+  "base_date": "20261220",
+  "tmfc": "202612200600",
   "forecast_days": 8,
   "high_risk_days": 0,
   "dry_days": 0,
   "forecasts": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "day_offset": 3,
       "weather_code": "",
       "weather_label": "",
@@ -23,7 +23,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "day_offset": 4,
       "weather_code": "",
       "weather_label": "",
@@ -37,7 +37,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "day_offset": 5,
       "weather_code": "",
       "weather_label": "",
@@ -51,7 +51,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "day_offset": 6,
       "weather_code": "",
       "weather_label": "",
@@ -65,7 +65,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "day_offset": 7,
       "weather_code": "",
       "weather_label": "",
@@ -79,7 +79,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "day_offset": 8,
       "weather_code": "",
       "weather_label": "",
@@ -93,7 +93,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "day_offset": 9,
       "weather_code": "",
       "weather_label": "",
@@ -107,7 +107,7 @@
       "fire_risk_label": "낮음"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "day_offset": 10,
       "weather_code": "",
       "weather_label": "",
