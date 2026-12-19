@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-17T10:44:10.948240+09:00",
+  "timestamp": "2026-12-19T09:11:20.622259+09:00",
   "location": "경기도 화성시",
   "nx": 57,
   "ny": 74,
-  "base_date": "20261217",
-  "base_time": "1000",
+  "base_date": "20261219",
+  "base_time": "0900",
   "raw": {
-    "PTY": "1",
-    "REH": "94",
-    "RN1": "0.5",
-    "T1H": "6.5",
-    "UUU": "0.8",
-    "VEC": "256",
-    "VVV": "0.2",
-    "WSD": "0.8"
+    "PTY": "0",
+    "REH": "50",
+    "RN1": "0",
+    "T1H": "1.2",
+    "UUU": "1.8",
+    "VEC": "330",
+    "VVV": "-3",
+    "WSD": "3.5"
   },
   "parsed": {
-    "temperature": 6.5,
-    "humidity": 94,
-    "wind_speed": 0.8,
-    "wind_direction_deg": 256.0,
-    "wind_direction": "서남서풍",
-    "precipitation": 0.5,
-    "precipitation_type": "비"
+    "temperature": 1.2,
+    "humidity": 50,
+    "wind_speed": 3.5,
+    "wind_direction_deg": 330.0,
+    "wind_direction": "북북서풍",
+    "precipitation": 0.0,
+    "precipitation_type": "없음"
   },
   "fire_weather_index": {
-    "level": "low",
-    "label": "낮음",
-    "desc": "강수 중 — 정상 순찰 유지",
-    "score": 0.0
+    "level": "medium",
+    "label": "주의",
+    "desc": "예방 점검 필요",
+    "score": 0.306
   }
 }
